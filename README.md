@@ -246,15 +246,20 @@ docker compose up -d
 
 Cada servicio se ejecuta de forma independiente desde su directorio raíz.
 
-Trip Service
+###Trip Service
+```bash
 cd trip-service
 go run ./cmd
+```
 
-User Service
+###User Service
+```bash
 cd user-service
 go run ./cmd
+```
 
-Vehicle Service
+###Vehicle Service
+```bash
 cd vehicle-service
 go run ./cmd
----
+
