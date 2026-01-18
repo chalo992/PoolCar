@@ -242,7 +242,7 @@ Actualmente Docker se utiliza únicamente para levantar RabbitMQ.
 
 ```bash
 docker compose up -d
-
+```
 
 Cada servicio se ejecuta de forma independiente desde su directorio raíz.
 
