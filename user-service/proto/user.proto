@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package user;
+
+option go_package = "github.com/chalo992/user-service/proto/userpb";
+
+message IdUserRequest {
+    int64 id = 1;
+}
+
+message BalanceResponse {
+    bool balance = 1;
+}
+
+service UserService {
+    rpc GetUserBalance (IdUserRequest) returns (BalanceResponse);
+}

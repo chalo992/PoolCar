@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package vehicle;
+
+option go_package = "github.com/chalo992/vehicle-service/proto/vehiclepb";
+
+message IdVehicleRequest {
+    int64 id = 1;
+}
+
+message IdDriver {
+    int64 id = 1;
+}
+
+message VehicleCapacityResponse {
+    int32 capacity = 1;
+}
+
+message VehicleYearResponse {
+   int64 date_vehicle = 1;
+}
+
+message VehicleBonusResponse {
+    double bonus = 1;
+}
+
+service VehicleService {
+    rpc GetVehicleCapacity (IdVehicleRequest) returns (VehicleCapacityResponse);
+    rpc GetDateVehicle (IdDriver) returns (VehicleYearResponse);
+    rpc GetBonusVehicle (IdDriver) returns (VehicleBonusResponse);
+    rpc GetIdDriver (IdVehicleRequest) returns (IdDriver);
+}
