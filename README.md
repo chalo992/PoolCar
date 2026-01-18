@@ -102,7 +102,7 @@ SECRET=
 RABBIT_ADDRESS=
 RABBIT_NAME=
 
----
+```
 
 📂 Estructura del proyecto
 
@@ -146,7 +146,7 @@ trip-service/
 ├── .env
 ├── go.mod
 └── go.sum
-
+```
 
 📂 User Service
 ```text
@@ -190,7 +190,7 @@ user-service/
 ├── .env
 ├── go.mod
 └── go.sum
-
+```
 
 📂 Vehicle Service
 ```text
@@ -233,7 +233,7 @@ vehicle-service/
 ├── .env
 ├── go.mod
 └── go.sum
-
+```
 ---
 
 🚀 Ejecución del proyecto
