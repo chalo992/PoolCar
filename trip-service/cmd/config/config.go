@@ -37,5 +37,5 @@ func Config() {
 	ConfigDB.Port = os.Getenv("DB_PORT")
 	SecretKey = os.Getenv("SECRET")
 	ConfRabbit.Address = os.Getenv("RABBIT_ADDRESS")
-	ConfRabbit.Name = os.Getenv("trip")
+	ConfRabbit.Name = os.Getenv("RABBIT_NAME")
 }
