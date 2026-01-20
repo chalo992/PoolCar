@@ -102,7 +102,7 @@ SECRET=
 RABBIT_ADDRESS=
 RABBIT_NAME=
 
----
+```
 
 📂 Estructura del proyecto
 
@@ -146,7 +146,7 @@ trip-service/
 ├── .env
 ├── go.mod
 └── go.sum
-
+```
 
 📂 User Service
 ```text
@@ -190,7 +190,7 @@ user-service/
 ├── .env
 ├── go.mod
 └── go.sum
-
+```
 
 📂 Vehicle Service
 ```text
@@ -233,7 +233,7 @@ vehicle-service/
 ├── .env
 ├── go.mod
 └── go.sum
-
+```
 ---
 
 🚀 Ejecución del proyecto
@@ -242,19 +242,24 @@ Actualmente Docker se utiliza únicamente para levantar RabbitMQ.
 
 ```bash
 docker compose up -d
-
+```
 
 Cada servicio se ejecuta de forma independiente desde su directorio raíz.
 
-Trip Service
+#Trip Service
+```bash
 cd trip-service
 go run ./cmd
+```
 
-User Service
+#User Service
+```bash
 cd user-service
 go run ./cmd
+```
 
-Vehicle Service
+#Vehicle Service
+```bash
 cd vehicle-service
 go run ./cmd
----
+
